@@ -1,0 +1,42 @@
+{
+  "manifest_version": 2,
+  "name": "FoxBridge Agent Bridge",
+  "version": "0.1.0",
+  "description": "Lets a local AI agent drive this real Firefox profile like Camofox (tabs, snapshot, click/type, JS eval, screenshots, cookies). Bridge: http://127.0.0.1:9379",
+  "permissions": [
+    "tabs",
+    "cookies",
+    "downloads",
+    "storage",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "match_about_blank": false
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "foxbridge@local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "browser_action": {
+    "default_title": "FoxBridge Manager",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon48.png"
+    }
+  },
+  "icons": {
+    "48": "icon48.png"
+  }
+}

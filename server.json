@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.s-b-repo/foxbridge",
+  "title": "FoxBridge",
+  "description": "Drive your real Firefox profile from an MCP client: tabs, accessibility-style snapshot, click/type, JS evaluation, screenshots, downloads, cookie profiles, plus local OCR captcha assist and AI assist. Localhost bridge + Firefox WebExtension; no cloud.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/s-b-repo/foxbridge",
+  "repository": {
+    "url": "https://github.com/s-b-repo/foxbridge",
+    "source": "github"
+  },
+  "packages": []
+}
